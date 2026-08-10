@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/oscar-service/:path*",
+      "destination": "https://fyefi0v5cjtipuk9.public.blob.vercel-storage.com/oscar-service/:path*"
+    }
+  ]
+}
